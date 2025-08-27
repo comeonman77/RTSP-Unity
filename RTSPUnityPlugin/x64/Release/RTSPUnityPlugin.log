@@ -1,0 +1,9 @@
+﻿  pch.cpp
+  RTSPManager.cpp
+  RTSPPlugin.cpp
+     Creating library C:\Users\ia-minjun.choi\source\repos\RTSPUnityPlugin\x64\Release\RTSPUnityPlugin.lib and object C:\Users\ia-minjun.choi\source\repos\RTSPUnityPlugin\x64\Release\RTSPUnityPlugin.exp
+  Generating code
+  Previous IPDB not found, fall back to full compilation.
+  All 222 functions were compiled because no usable IPDB/IOBJ from previous compilation was found.
+  Finished generating code
+  RTSPUnityPlugin.vcxproj -> C:\Users\ia-minjun.choi\source\repos\RTSPUnityPlugin\x64\Release\RTSPUnityPlugin.dll
